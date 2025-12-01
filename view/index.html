@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Página Principal</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css">
+    <link rel="shortcut icon" href="../img/logo_qg.jpg">
+    <link rel="stylesheet" href="../css/estilo.css">
+
+    <script src="../js/index.js"></script>
+</head>
+<body class="d-flex flex-column min-vh-100">
+    <header>
+        <nav class="navbar navbar-expand-lg bg-dark py-3">
+            <div class="container-fluid">
+                <a class="navbar-brand fw-bold" href="index.html">QG Eventos</a>
+
+                <button class="navbar-toggler btn-outline-light" type="button" 
+                        data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" 
+                        aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon text-light"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="index.html">Início</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="cadastrar_evento.html">Novo Evento</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="fazer_inscricao.html">Inscrições</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="sobre.html">Sobre</a>
+                        </li>
+                    </ul>
+                    <form class="d-flex" role="search" onsubmit="return false;">
+                    <input id="campo-pesquisa"
+                           class="form-control me-2"
+                           type="search"
+                           placeholder="Pesquisar eventos..."
+                           aria-label="Pesquisar">
+                    <button class="btn btn-outline-light" type="button" id="btn-limpar-pesquisa">
+                        Limpar
+                    </button>
+                </form>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main class="flex-grow-1">
+        <!-- SEÇÃO DO BANNER -->
+        <section class="w-100 banner d-flex align-items-center">
+            <div class="container d-flex justify-content-between align-items-center">
+                <h1 class="text-white font-900">Eventos do QG</h1>
+                <h1 class="text-white font-900">2025</h1>
+            </div>
+        </section>
+        
+    <section class="py-4">
+        <div class="container">
+            <div class="row w-100 d-flex justify-content-center">
+                <h1 class="titulo text-center">EVENTOS</h1>
+            </div>
+        </div>
+    </section>
+
+    <div class="d-flex justify-content-center mb-5">
+        <select id="ordenar-eventos" class="form-select w-auto">
+            <option value="data-asc">Data mais próxima</option>
+            <option value="data-desc">Data mais distante</option>
+            <option value="titulo-asc">Título A-Z</option>
+            <option value="titulo-desc">Título Z-A</option>
+        </select>
+    </div>
+        
+        <!-- SESSÃO DOS EVENTOS -->
+        <section class="container container-eventos pt-5">
+            <div class="row g-4" id="lista-eventos">
+
+                <!-- EVENTO 01 -->
+                <div class="col-12 col-md-6 coluna-evento card border-0 p-0 bg-transparent" 
+                    data-id="evento01"
+                    data-titulo="Campeonato de FIFA Diorginho11"
+                    data-inicio="2026-01-03T19:00:00">
+                    <div class="card-body ">
+                        <img class="img-evento" src="../img/evento1.png" alt="Evento 01">
+                        <h3>
+                            Campeonato de FIFA Diorginho11
+                        </h3>
+                        <p>Domine os gramados virtuais! O Campeonato FIFA QG te espera. Mostre suas habilidades e concorra a prêmios incríveis. Vagas limitadas, garanta já sua participação! </p>
+
+                        <p class="mb-1"><strong>Início:</strong> 03/01/2026 19:00</p>
+                        <p class="text-muted small mb-2" data-contador="2026-01-03T19:00:00"></p>
+
+                        <div class="d-flex w-100 justify-content-end mt-2">                           
+                        <button type="button" class="btn btn-sm btn-outline-warning me-2 btn-favorito">
+                            ⭐
+                        </button>                    
+                            <button type="button" class="btn btn-info me-2" data-bs-toggle="modal" data-bs-target="#evento01">Detalhes</button>
+                            <a href="fazer_inscricao.html" class="btn btn-dark">Inscrever-se</a>
+                        </div>
+                    </div>
+                </div>
+
+                 <!-- EVENTO 02 -->
+                <div class="col-12 col-md-6 coluna-evento card border-0 p-0 bg-transparent" 
+                data-id="evento02"
+                data-titulo="Maratona Dos que Eras"
+                data-inicio="2026-11-25T07:00:00">
+                    <div class="card-body ">
+                        <img class="img-evento" src="../img/evento2.png" alt="Evento 01">
+                        <h3>
+                            Maratona Dos que Eras
+                        </h3>
+                        <p>Desafie seus limites! A Maratona QG está chegando. Prepare seus tênis e venha fazer história conosco. Inscrições em breve!  </p>
+                        
+                        <p class="mb-1"><strong>Início:</strong> 25/11/2026 07:00</p>
+                        <p class="text-muted small mb-2" data-contador="2026-11-25T07:00:00"></p>
+
+                        <div class="d-flex w-100 justify-content-end mt-2">
+                        <button type="button" class="btn btn-sm btn-outline-warning me-2 btn-favorito">
+                        ⭐
+                        </button>
+                            <button type="button" class="btn btn-info me-2" data-bs-toggle="modal" data-bs-target="#evento02">Detalhes</button>
+                            <a href="fazer_inscricao.html" class="btn btn-dark">Inscrever-se</a>
+                        </div>
+                    </div>
+                </div>
+                
+                    <!-- EVENTO 03 -->
+                <div class="col-12 col-md-6 coluna-evento card border-0 p-0 bg-transparent" 
+                    data-id="evento03"
+                    data-titulo="Sinuquinha do QG"
+                    data-inicio="2026-10-05T21:00:00">
+                    <div class="card-body ">
+                        <img class="img-evento" src="../img/evento3.png" alt="Evento 01">
+                        <h3>
+                            Sinuquinha do QG
+                        </h3>
+                        <p>Precisão e estratégia na mesa! O Campeonato de Sinuca do QG está aberto. Afie seu taco, prepare a mira e venha disputar o título. Inscreva-se e mostre que você é o mestre da tacada! </p>
+                        
+                        <p class="mb-1"><strong>Início:</strong> 05/10/2026 21:00</p>
+                        <p class="text-muted small mb-2" data-contador="2026-10-05T09:00:00"></p>
+                        
+                        <div class="d-flex w-100 justify-content-end mt-2">
+                            <button type="button" class="btn btn-sm btn-outline-warning me-2 btn-favorito">
+                            ⭐
+                            </button>
+                            <button type="button" class="btn btn-info me-2" data-bs-toggle="modal" data-bs-target="#evento03">Detalhes</button>
+                            <a href="fazer_inscricao.html" class="btn btn-dark">Inscrever-se</a>
+                        </div>
+                    </div>
+                </div>
+
+                 <!-- EVENTO 04 -->
+                <div class="col-12 col-md-6 coluna-evento card border-0 p-0 bg-transparent" 
+                data-id="evento04"
+                data-titulo="Piscininha do QG"
+                data-inicio="2026-01-20T18:00:00">
+                    <div class="card-body ">
+                        <img class="img-evento" src="../img/evento4.png" alt="Evento 01">
+                        <h3>
+                            Piscininha do QG
+                        </h3>
+                        <p>Noite de calor e pura diversão! A Pool Party QG vai incendiar a noite. Prepare o traje de banho e venha curtir uma festa inesquecível sob as estrelas, com DJs e bar exclusivo. Garanta seu lugar nessa celebração refrescante! </p>
+                        
+                        <p class="mb-1"><strong>Início:</strong> 20/01/2026 18:00</p>
+                        <p class="text-muted small mb-2" data-contador="2026-01-10T09:00:00"></p>
+
+                        <div class="d-flex w-100 justify-content-end mt-2">
+                            <button type="button" class="btn btn-sm btn-outline-warning me-2 btn-favorito">
+                            ⭐
+                            </button>
+                            <button type="button" class="btn btn-info me-2" data-bs-toggle="modal" data-bs-target="#evento04">Detalhes</button>
+                            <a href="fazer_inscricao.html" class="btn btn-dark">Inscrever-se</a>
+                        </div>
+                    </div>
+                </div>
+
+                    <!-- EVENTO 05 -->
+                <div class="col-12 col-md-6 coluna-evento card border-0 p-0 bg-transparent" 
+                    data-id="evento05"
+                    data-titulo="Matinho no VipsBar"
+                    data-inicio="2026-05-12T18:00:00">
+                    <div class="card-body ">
+                        <img class="img-evento" src="../img/evento5.png" alt="Evento 01">
+                        <h3>
+                            Matinho no VipsBar
+                        </h3>
+                        <p>Hora de relaxar e prosear! O QG convida para o 'Matinho no VipsBar'. Traga sua cuia e bomba, prepare a erva e venha compartilhar uma boa roda de chimarrão conosco. Um momento para confraternizar e curtir o fim de tarde! </p>
+                        
+                        <p class="mb-1"><strong>Início:</strong> 12/05/2026 18:00</p>
+                        <p class="text-muted small mb-2" data-contador="2026-05-12T09:00:00"></p>
+                        
+                        <div class="d-flex w-100 justify-content-end mt-2">
+                            <button type="button" class="btn btn-sm btn-outline-warning me-2 btn-favorito">
+                            ⭐
+                            </button>
+                            <button type="button" class="btn btn-info me-2" data-bs-toggle="modal" data-bs-target="#evento05">Detalhes</button>
+                            <a href="fazer_inscricao.html" class="btn btn-dark">Inscrever-se</a>
+                        </div>
+                    </div>
+                </div>
+
+                    <!-- EVENTO 06 -->
+                <div class="col-12 col-md-6 coluna-evento card border-0 p-0 bg-transparent" 
+                    data-id="evento06"
+                    data-titulo="Truco dos Guri"
+                    data-inicio="2026-11-10T18:00:00">
+                    <div class="card-body ">
+                        <img class="img-evento" src="../img/evento6.png" alt="Evento 01">
+                        <h3>
+                            Truco dos Guri
+                        </h3>
+                        <p>Prepare o grito e a lábia! O Campeonato de Truco do QG está formado. Chame sua dupla, embaralhe as cartas e venha disputar quem manda no blefe. Seis, ladrão! Inscrições abertas! </p>
+                        
+                        <p class="mb-1"><strong>Início:</strong> 10/11/2026 18:00</p>
+                        <p class="text-muted small mb-2" data-contador="2026-11-10T09:00:00"></p>
+                        
+                        <div class="d-flex w-100 justify-content-end mt-2">
+                            <button type="button" class="btn btn-sm btn-outline-warning me-2 btn-favorito">
+                            ⭐
+                            </button>
+                            <button type="button" class="btn btn-info me-2" data-bs-toggle="modal" data-bs-target="#evento06">Detalhes</button>
+                            <a href="fazer_inscricao.html" class="btn btn-dark">Inscrever-se</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="w-100 banner-2 align-items-center">
+        </section>
+    </main>
+
+   <!-- Modal-1 -->
+    <div class="modal fade" id="evento01" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content bg-dark">
+            <div class="modal-header">
+                <h1 class="modal-title text-white fs-5" id="exampleModalLabel">Campeonato de FIFA Diorginho11</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <img src="../img/evento1.png" class="img-fluid rounded mb-3" alt="Banner Campeonato de FIFA Diorginho11">
+                <p>
+                    Domine os gramados virtuais e mostre quem é o verdadeiro craque do controle! ⚽🎮<br>
+                    O <strong>Campeonato de FIFA Diorginho11</strong>, organizado pela equipe <strong>QG Eventos</strong>,
+                    reúne os melhores jogadores da comunidade em partidas 1x1 emocionantes no <strong>PlayStation 5</strong>.
+                </p>
+                <p>
+                    Com <strong>premiação em dinheiro (R$500 + troféu)</strong> e <strong>vagas limitadas</strong>,
+                    este torneio é a chance perfeita de exibir suas habilidades, competir em alto nível
+                    e viver uma experiência digna dos grandes campeonatos de eSports.
+                </p>
+                <p>
+                    Garanta já sua inscrição e venha disputar o título de campeão no evento mais esperado do ano!
+                </p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-dark" data-bs-dismiss="modal">Close</button>
+                <a href="fazer_inscricao.html" class="btn btn-info">Inscrever-se</a>
+            </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal-2 -->
+    <div class="modal fade" id="evento02" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content bg-dark">
+            <div class="modal-header">
+                <h1 class="modal-title text-white fs-5" id="exampleModalLabel">Maratona Dos que Eras</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <img src="../img/evento2.png" class="img-fluid rounded mb-3" alt="Banner Maratona Dos que Eras">
+                <p>
+                    Supere seus limites e viva a emoção da corrida com a <strong>Maratona QG – Dos que Eras</strong>! 🏅<br>
+                    Com percursos de <strong>5 km, 10 km e 21 km</strong>, o evento promete unir atletas de todos os níveis
+                    em uma manhã de energia, superação e espírito esportivo.
+                </p>
+                <p>
+                    A largada acontece às <strong>7h</strong>, no <strong>Parque Ibirapuera</strong>, e contará com estrutura completa
+                    para hidratação, cronometragem e áreas de apoio aos participantes.
+                </p>
+                <p>
+                    Prepare seus tênis, desafie-se e venha fazer parte dessa história!
+                    <strong>As inscrições abrem em breve</strong> — não perca essa chance de correr lado a lado com os melhores!
+                </p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-dark" data-bs-dismiss="modal">Close</button>
+                <a href="fazer_inscricao.html" class="btn btn-info">Inscrever-se</a>
+            </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal-3 -->
+    <div class="modal fade" id="evento03" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content bg-dark">
+            <div class="modal-header">
+                <h1 class="modal-title text-white fs-5" id="exampleModalLabel">Sinuquinha do QG</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                 <img src="../img/evento3.png" class="card-img-top" alt="Piscininha do QG">
+                <p>
+                    O <strong>Campeonato de Sinuca do QG</strong> é o evento perfeito para quem domina a arte da precisão e da estratégia! 
+                    Disputado no formato <strong>1x1</strong>, o torneio acontecerá no <strong>QG Sports Bar</strong>, em um ambiente descontraído e competitivo. 
+                    Mostre sua mira e sua frieza em partidas eletrizantes!
+                </p>
+                <p>
+                    💵 <strong>Inscrição:</strong> R$50<br>
+                    🏆 <strong>Premiação:</strong> R$300 + Troféu<br>
+                    ⚡ <strong>Formato:</strong> Individual (1x1)<br>
+                    📍 <strong>Local:</strong> QG Sports Bar
+                </p>
+                <p class="mb-0">
+                    As <strong>vagas são limitadas</strong>, então garanta já sua inscrição e venha disputar o título de campeão!
+                </p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-dark" data-bs-dismiss="modal">Close</button>
+                <a href="fazer_inscricao.html" class="btn btn-info">Inscrever-se</a>
+            </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal-4 -->
+    <div class="modal fade" id="evento04" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content bg-dark">
+            <div class="modal-header">
+                <h1 class="modal-title text-white fs-5" id="exampleModalLabel">Piscininha do QG</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <img src="../img/evento4.png" class="card-img-top" alt="Piscininha do QG">
+                <p>
+                    A <strong>Pool Party QG</strong> vai transformar o <strong>Clube Azul</strong> em um verdadeiro paraíso noturno! 
+                    Um evento único com <strong>DJs renomados, iluminação especial, drinks e uma vibe inesquecível</strong> à beira da piscina.
+                </p>
+                <p>
+                    📅 <strong>Data:</strong> 20/01/2026<br>
+                    ⏰ <strong>Horário:</strong> 18h às 03h<br>
+                    📍 <strong>Local:</strong> Clube Azul<br>
+                    🎧 <strong>Atrações:</strong> DJs + Efeitos de luz + Área VIP + Drinks especiais
+                </p>
+                <p class="mb-0">
+                    Venha viver uma noite vibrante e refrescante com o QG Eventos! Traga seus amigos e aproveite a festa mais esperada do ano. 💦
+                </p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-dark" data-bs-dismiss="modal">Close</button>
+                <a href="fazer_inscricao.html" class="btn btn-info">Inscrever-se</a>
+            </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal-5 -->
+    <div class="modal fade" id="evento05" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content bg-dark">
+            <div class="modal-header">
+                <h1 class="modal-title text-light fs-5" id="exampleModalLabel">Matinho no VipsBar</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <img src="../img/evento5.png" class="card-img-top rounded-top" alt="Matinho no VipsBar">
+                <p>
+                    Nada melhor do que uma boa roda de chimarrão para encerrar a semana! O <strong>Matinho no VipsBar</strong> é um evento descontraído para reunir amigos, trocar ideias e curtir uma boa música num ambiente leve e convidativo.
+                </p>
+                <p>
+                    🍵 <strong>Data:</strong> 12/05/2026<br>
+                    ⏰ <strong>Horário:</strong> 18h às 19h<br>
+                    📍 <strong>Local:</strong> VipsBar – Área Reservada<br>
+                    👕 <strong>Traje:</strong> Casual e Convidativo
+                </p>
+                <p class="mb-0">
+                    Traga sua cuia, bomba e erva — e venha compartilhar um mate com a galera do QG!  
+                    <strong>Um momento de descontração, tradição e boas risadas.</strong>
+                </p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-dark" data-bs-dismiss="modal">Close</button>
+                <a href="fazer_inscricao.html" class="btn btn-info">Inscrever-se</a>
+            </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal-6 -->
+    <div class="modal fade" id="evento06" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content bg-dark">
+            <div class="modal-header">
+                <h1 class="modal-title text-white fs-5" id="exampleModalLabel">Truco dos Guri</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <img src="../img/evento6.png" class="card-img-top" alt="Truco dos Guri">
+                <p>
+                    O <strong>Campeonato de Truco do QG</strong> promete ser uma noite de pura adrenalina e risadas! Forme sua dupla, embaralhe as cartas e venha disputar o título de quem tem mais sorte, estratégia e cara de pau.
+                </p>
+                <p>
+                    📅 <strong>Data:</strong> 10/11/2026<br>
+                    ⏰ <strong>Horário:</strong> 20h00<br>
+                    📍 <strong>Local:</strong> Bar do Lore<br>
+                    💵 <strong>Inscrição:</strong> R$50 (por dupla)<br>
+                    🏆 <strong>Premiação:</strong> R$500 + Troféu
+                </p>
+                <p class="mb-0">
+                    Mostre suas habilidades e prepare o grito de "TRUCO, SEIS!" 😎  
+                    As <strong>inscrições são limitadas</strong>, então garanta já a sua vaga e venha jogar com os guri!
+                </p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-dark" data-bs-dismiss="modal">Close</button>
+                <a href="fazer_inscricao.html" class="btn btn-info">Inscrever-se</a>
+            </div>
+            </div>
+        </div>
+    </div>
+
+
+
+<footer class="bg-dark text-center text-light d py-3 mt-5">
+<p class="mb-0">&copy; Handigunts — Todos os direitos reservados.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
